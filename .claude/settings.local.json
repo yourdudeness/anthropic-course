@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx vitest:*)",
+      "Skill(keybindings-help)",
+      "Bash(npm audit fix:*)",
+      "Bash(npm show:*)",
+      "Bash(node -e \"const d=JSON.parse\\(require\\(''fs''\\).readFileSync\\(''/dev/stdin'',''utf8''\\)\\); console.log\\(d.filter\\(v=>v.startsWith\\(''4.''\\)||v.startsWith\\(''5.''\\)\\).slice\\(-20\\).join\\(''\\\\n''\\)\\)\")",
+      "Bash(node -e:*)",
+      "mcp__playwright",
+      "mcp__playwright__browser_navigate",
+      "Bash(git init:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)"
+    ]
+  }
+}
